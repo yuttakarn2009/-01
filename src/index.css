@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Prompt", "Sarabun", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-body {
+  font-family: "Sarabun", "Prompt", sans-serif;
+}
+
+.font-display {
+  font-family: "Prompt", "Sarabun", sans-serif;
+}
+
+/* Custom slim scrollbar for left building list */
+.farm-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.farm-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.farm-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 92, 58, 0.28);
+  border-radius: 999px;
+}
+
+.farm-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 92, 58, 0.45);
+}
+
+/* Vertical / horizontal Day-Night range slider */
+.daynight-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #ffb86c 0%,
+    #7bd2ff 24%,
+    #fff1a8 48%,
+    #ff8b6a 72%,
+    #283473 90%,
+    #11183c 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.daynight-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 3px solid #f59e0b;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.28);
+  cursor: grab;
+  transition: transform 0.15s ease;
+}
+
+.daynight-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.daynight-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.06);
+}
+
+.daynight-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 3px solid #f59e0b;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.28);
+  cursor: grab;
+}
+
+/* Floating 3D label hover state */
+.farm-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -100%);
+  pointer-events: auto;
+  will-change: transform, opacity;
+  transition: opacity 0.2s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.farm-label:hover {
+  z-index: 40 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .farm-label,
+  .daynight-slider::-webkit-slider-thumb {
+    transition: none;
+  }
+}

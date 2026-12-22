@@ -1,0 +1,6 @@
+{
+  "name": "ชีววิถีเด็กเกษตรพะเยา 3D",
+  "description": "แผนที่ 3 มิติสไตล์ Low-Poly สีสันสดใสของศูนย์การเรียนรู้เศรษฐกิจพอเพียง ชีววิถีเด็กเกษตรพะเยา พร้อมระบบหมุนกล้อง 360 องศา ป้ายชื่อคลิกซูมได้ และโหมดกลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
